@@ -14,6 +14,7 @@
  *   <li><b>Strategy</b> – Define a family of algorithms and make them interchangeable</li>
  *   <li><b>Template Method</b> – Define the skeleton of an algorithm in a base class</li>
  *   <li><b>Visitor</b> – Separate an algorithm from the objects it operates on</li>
+ *   <li><b>Interpreter</b> – Define a grammar and an interpreter for a language</li>
  * </ul>
  */
 package dev.gaurav.patterns.behavioral;
